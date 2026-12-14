@@ -1,0 +1,16 @@
+{
+  "name": "royal-rummy-android",
+  "version": "1.0.0",
+  "description": "Royal Rummy & 7 Cards Show Android App",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

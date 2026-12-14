@@ -1,0 +1,6 @@
+{
+  "appId": "com.royal.rummy",
+  "appName": "Royal Rummy",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
